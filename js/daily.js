@@ -147,9 +147,9 @@ function updateDailyProgress() {
     // Cover stat: today's sleep / earlyrise / nofap completion
     const coverEl = document.getElementById('stat-rhythm');
     if (coverEl) {
-        // Each emoji is lit when that habit is done today, dimmed otherwise
+        // Each bar is full when that habit is done today, empty otherwise
         coverEl.querySelectorAll('[data-habit]').forEach(el => {
-            el.style.opacity = todayHabits[el.dataset.habit] === true ? '1' : '0.25';
+            el.style.width = todayHabits[el.dataset.habit] === true ? '100%' : '0';
         });
     }
     updateDailyHistoryTable();
