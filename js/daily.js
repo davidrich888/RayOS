@@ -144,6 +144,12 @@ function updateDailyProgress() {
     document.getElementById('daily-done').textContent = done;
     document.getElementById('daily-total').textContent = totalCount;
     document.getElementById('daily-bar').style.width = (done / totalCount * 100) + '%';
+    // Cover stat: today's sleep / earlyrise / nofap completion
+    const coverEl = document.getElementById('stat-rhythm');
+    if (coverEl) {
+        const core = ['sleep', 'earlyrise', 'nofap'];
+        coverEl.textContent = core.filter(h => todayHabits[h] === true).length + '/' + core.length;
+    }
     updateDailyHistoryTable();
 }
 
