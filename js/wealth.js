@@ -81,8 +81,9 @@ function updateWealthDisplay() {
         // Emergency fund progress toward NT$3,000,000 (cover stat box)
         const statReserve = document.getElementById('stat-reserve');
         if (statReserve) {
-            const reserve = (lat.categories && lat.categories['備用金']) || 0;
-            statReserve.textContent = Math.min(100, reserve / 3000000 * 100).toFixed(1) + '%';
+            // Manually maintained: current emergency fund NT$1,000,000 (Ray, 2026-12-08); update when it changes
+            const reserve = 1000000;
+            statReserve.textContent = Math.min(100, reserve / 3000000 * 100).toFixed(0) + '%';
         }
         const statMdd = document.getElementById('stat-mdd');
         if (mdd && mdd > 0) {
