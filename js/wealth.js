@@ -84,9 +84,19 @@ function updateWealthDisplay() {
             // Manually maintained: current emergency fund NT$1,000,000 (Ray, 2026-12-08); update when it changes
             const reserve = 1000000;
             const reservePct = Math.min(100, reserve / 3000000 * 100);
-        statReserve.textContent = reservePct.toFixed(0) + '%';
-        const reserveBar = document.getElementById('stat-reserve-bar');
-        if (reserveBar) reserveBar.style.width = reservePct.toFixed(1) + '%';
+            statReserve.textContent = reservePct.toFixed(0) + '%';
+            const reserveBar = document.getElementById('stat-reserve-bar');
+            if (reserveBar) reserveBar.style.width = reservePct.toFixed(1) + '%';
+        }
+        // TWII algo account progress toward NT$1,000,000 (cover stat box)
+        const statTwii = document.getElementById('stat-twii');
+        if (statTwii) {
+            // Manually maintained: current TWII account NT$400,000 (Ray, 2026-12-08); update when it changes
+            const twii = 400000;
+            const twiiPct = Math.min(100, twii / 1000000 * 100);
+            statTwii.textContent = twiiPct.toFixed(0) + '%';
+            const twiiBar = document.getElementById('stat-twii-bar');
+            if (twiiBar) twiiBar.style.width = twiiPct.toFixed(1) + '%';
         }
         const statMdd = document.getElementById('stat-mdd');
         if (mdd && mdd > 0) {
