@@ -83,7 +83,10 @@ function updateWealthDisplay() {
         if (statReserve) {
             // Manually maintained: current emergency fund NT$1,000,000 (Ray, 2026-12-08); update when it changes
             const reserve = 1000000;
-            statReserve.textContent = Math.min(100, reserve / 3000000 * 100).toFixed(0) + '%';
+            const reservePct = Math.min(100, reserve / 3000000 * 100);
+        statReserve.textContent = reservePct.toFixed(0) + '%';
+        const reserveBar = document.getElementById('stat-reserve-bar');
+        if (reserveBar) reserveBar.style.width = reservePct.toFixed(1) + '%';
         }
         const statMdd = document.getElementById('stat-mdd');
         if (mdd && mdd > 0) {

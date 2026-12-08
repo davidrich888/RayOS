@@ -127,6 +127,8 @@
         .stat-box-trend.down { color: var(--danger); }
         .stat-value { font-size: 26px; font-weight: 800; letter-spacing: -0.5px; }
         .stat-label { font-size: 11px; color: var(--text-dim); margin-top: 5px; }
+        .stat-progress { height: 4px; border-radius: 2px; background: rgba(255,255,255,0.08); margin-top: 12px; overflow: hidden; }
+        .stat-progress-fill { height: 100%; width: 0; border-radius: 2px; background: var(--accent); transition: width 0.6s ease; }
         
         /* Cards */
         .cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
