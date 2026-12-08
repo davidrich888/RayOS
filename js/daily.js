@@ -180,7 +180,8 @@ function loadDailyHabits() {
             d.setDate(d.getDate() - 1);
         } else break;
     }
-    document.getElementById('stat-streak').textContent = streak;
+    const streakEl = document.getElementById('stat-streak');
+    if (streakEl) streakEl.textContent = streak;
     updateDailyProgress();
     updateDailyHistoryTable();
 }
