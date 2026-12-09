@@ -79,7 +79,7 @@ EXPENSE_CATEGORIES = {
         'SUBEASY', 'MANYCHAT', 'CANVA', 'FUNNEL MASTE', 'ZAC PHUA',
         'ROLL TO REEL',
     ],
-    'AI/SaaS': [
+    'AI/SaaS': ['GOOGLE ONE', 'GOOGLE*GOOGLE*ONE', 'GOOGLE G1AI', 'METRICOOL', 
         'ANTHROPIC', 'CLAUDE.AI', 'N8N', 'PADDLE',
         'APIFY', 'ELEVENLABS', 'UPPIT', 'OPENAI', 'MIDJOURNEY',
         'VERCEL',
@@ -102,7 +102,7 @@ EXPENSE_CATEGORIES = {
         'ALPHA FLIGHT', 'JR EAST',
         '格上', '租車', 'IRENT', 'ZIPCAR', '和運',
     ],
-    '餐飲': [
+    '餐飲': ['SOZAI', 'RISORISO', '里頌', '刁民酸菜魚', '哈塔牛排', 'AROITHAI', '老裁縫', '麥當勞', 'CAMA太平', 
         'UBEREATS', '優食', 'FOODPANDA', '7-ELEVEN', '全家便利', '萊爾富',
         'STARBUCKS', '星巴克', 'MOS-', 'MOS ', 'CAFE', 'SUSHI', 'HANDROLL',
         '全聯', '義美', 'PUTIEN', 'MUNCHIZ', 'XIAOLONGKAN', 'HOTPOT',
@@ -122,7 +122,7 @@ EXPENSE_CATEGORIES = {
         '美食', '餐飲', '肝新', '嵩SUNG',
         '淡定的蚌', 'IHERB', '巧味膳房',
     ],
-    '旅行': [
+    '旅行': ['VIATOR', 'EVA AIR', 
         'AIRBNB', 'BOOKING.COM', 'AGODA', '航空', 'AIRLINES', 'HOTEL', '飯店', 'KLOOK',
         'KIWI.COM', 'STARLUX', 'FLYSCOOT', 'TOKYO', 'SHIBUYA', 'EKKAMAI', '易遊網',
         'TRIP.COM', 'BANGKO', 'BANGKOK', 'DUBAI', 'DUTY FREE', 'DUTY_FREE', 'RYANAIR',
@@ -137,13 +137,13 @@ EXPENSE_CATEGORIES = {
         'EDOGAWABASHI', 'AIS BY OUTLET',
     ],
     '保險': ['國泰人壽', '保險', 'TOKIO MARINE'],
-    '投資自己': [
+    '投資自己': ['WHOP*', 'JIANGTHEONE', 
         'WORLDGY', 'WORLDGYM', 'WORLD GY', 'JETTS FITNESS', 'NU TRITION DEPOT',
         'BOXING', '拳擊', 'UDEMY', 'COURSERA', 'MAVEN', 'COHORT', 'ACADEMY',
         'AAAACCELERATOR', 'NEW MARKET SOLUTIONS', 'CREATOR COLLEGE',
     ],
     '健身': [],
-    '購物': [
+    '購物': ['SHOPEEPAY', 'READMOO', '讀墨', 
         'PCHOME', '蝦皮', 'LALAPORT', '秀泰', 'GLOBAL MALL', '環球',
         '富邦MOMO', 'MOMO購物', '無印良品', 'MUJI', '金典', '勤美',
         'CONVERSE', '大魯閣', '台灣菸酒', '連加', 'HOLA',
