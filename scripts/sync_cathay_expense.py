@@ -676,6 +676,7 @@ def sync_transactions_to_notion(new_transactions: list[dict]):
                 '金額': {'number': int(round(txn['amount']))},
             },
         })
+        existing_keys.add(key)  # same-run rows with an equal key must not be created twice
         created += 1
 
     print(f"  Notion detail: {created} new transactions created")
