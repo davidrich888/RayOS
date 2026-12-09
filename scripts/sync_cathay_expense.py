@@ -464,6 +464,19 @@ def merge_transactions(new_txns: list[dict]) -> tuple[list[dict], int]:
         send_tg_alert(f"⚠️ 信用卡 JSON 發現 {pre_dupes} 筆重複資料，已自動清除")
     existing = clean_existing
 
+    # Drop real-time provisional rows now covered by this statement (their desc
+    # differs from the statement's, so key dedup below cannot catch them).
+    # Provisional rows are written by scripts/ingest_realtime_expense.py.
+    if new_txns:
+        covered_until = max(t['date'] for t in new_txns)
+        kept = [t for t in existing
+                if not (t.get('card') == 'realtime-provisional' and t['date'] <= covered_until)]
+        purged = len(existing) - len(kept)
+        if purged:
+            print(f"  Removed {purged} provisional real-time rows covered by statement (<= {covered_until})")
+        existing = kept
+        seen_keys = {(t['date'], t['desc'], round(t['amount'], 2)): i for i, t in enumerate(existing)}
+
     # Build dedup set
     existing_keys = set(seen_keys.keys())
 

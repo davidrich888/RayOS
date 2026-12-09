@@ -17472,6 +17472,34 @@
     "month": "2026/08"
   },
   {
+    "date": "2026/08/13",
+    "desc": "PHAROSCOFF",
+    "amount": 150.0,
+    "category": "其他",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/13",
+    "desc": "PHAROSCOFF",
+    "amount": 290.0,
+    "category": "其他",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/13",
+    "desc": "優步-中華大車隊股份有",
+    "amount": 647.0,
+    "category": "交通",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/13",
+    "desc": "優步-飛狗衛星車隊",
+    "amount": 602.0,
+    "category": "交通",
+    "month": "2026/08"
+  },
+  {
     "date": "2026/08/14",
     "desc": "統一超商-長富",
     "amount": 85.0,
@@ -17482,6 +17510,34 @@
     "date": "2026/08/14",
     "desc": "統一超商-長富",
     "amount": 295.0,
+    "category": "餐飲",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/14",
+    "desc": "台灣麥當勞SOK-",
+    "amount": 69.0,
+    "category": "其他",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/14",
+    "desc": "格上租車-共享APP",
+    "amount": 8439.0,
+    "category": "交通",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/14",
+    "desc": "優步-永保車隊",
+    "amount": 278.0,
+    "category": "交通",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/14",
+    "desc": "50嵐民族店",
+    "amount": 130.0,
     "category": "餐飲",
     "month": "2026/08"
   },
@@ -17546,6 +17602,13 @@
     "desc": "全家便利商店-高雄臨一店KAOHSI",
     "amount": 130.0,
     "category": "餐飲",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/15",
+    "desc": "WORLDGY",
+    "amount": 888.0,
+    "category": "健身",
     "month": "2026/08"
   },
   {
@@ -17619,6 +17682,20 @@
     "month": "2026/08"
   },
   {
+    "date": "2026/08/16",
+    "desc": "國外交易手續費 -HIGGSF",
+    "amount": 8.0,
+    "category": "國外手續費",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/16",
+    "desc": "HIGGSFIELD INC.",
+    "amount": 500.0,
+    "category": "其他",
+    "month": "2026/08"
+  },
+  {
     "date": "2026/08/17",
     "desc": "連加*連加*KLOOK 客路TAIPEI",
     "amount": -2200.0,
@@ -17633,10 +17710,31 @@
     "month": "2026/08"
   },
   {
+    "date": "2026/08/17",
+    "desc": "優步-中天衛星車隊",
+    "amount": 201.0,
+    "category": "交通",
+    "month": "2026/08"
+  },
+  {
     "date": "2026/08/18",
     "desc": "立吉富-歐簿客科技股份有限公司TAIPEI",
     "amount": 6530.0,
     "category": "其他",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/18",
+    "desc": "國外交易手續費 -OPENAI",
+    "amount": 3.0,
+    "category": "國外手續費",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/18",
+    "desc": "OPENAI",
+    "amount": 168.0,
+    "category": "AI/SaaS",
     "month": "2026/08"
   },
   {
@@ -17658,6 +17756,20 @@
     "desc": "秀泰全球影城股份有限公司A9519 TAIPEI",
     "amount": 869.0,
     "category": "購物",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/19",
+    "desc": "國外交易手續費 -APPLE.",
+    "amount": 7.0,
+    "category": "國外手續費",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/19",
+    "desc": "APPLE.COM/BILL",
+    "amount": 490.0,
+    "category": "Apple",
     "month": "2026/08"
   },
   {
@@ -17696,6 +17808,48 @@
     "month": "2026/08"
   },
   {
+    "date": "2026/08/21",
+    "desc": "萊爾富-太平永成店",
+    "amount": 35.0,
+    "category": "餐飲",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/21",
+    "desc": "萊爾富-太平永成店",
+    "amount": 49.0,
+    "category": "餐飲",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/21",
+    "desc": "國外交易手續費 -TRADEZ",
+    "amount": 29.0,
+    "category": "國外手續費",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/21",
+    "desc": "TRADEZELLA",
+    "amount": 1953.0,
+    "category": "交易",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/21",
+    "desc": "樂購蝦皮-FORTYP",
+    "amount": 10230.0,
+    "category": "購物",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/21",
+    "desc": "商線-比樂懿股份有限公",
+    "amount": 5393.0,
+    "category": "其他",
+    "month": "2026/08"
+  },
+  {
     "date": "2026/08/22",
     "desc": "優步福爾摩沙股份有限公司-飛狗TAIPEI",
     "amount": 790.0,
@@ -17714,6 +17868,62 @@
     "desc": "優步福爾摩沙股份有限公司-中天TAIPEI",
     "amount": 40.0,
     "category": "交通",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/22",
+    "desc": "國外交易手續費 -DISNEY",
+    "amount": 4.0,
+    "category": "國外手續費",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/22",
+    "desc": "DISNEY PLUS",
+    "amount": 285.0,
+    "category": "娛樂",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/22",
+    "desc": "國外交易手續費 -TRADIN",
+    "amount": 4.0,
+    "category": "國外手續費",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/22",
+    "desc": "TRADINGVIEWV*PRODUCT",
+    "amount": 234.0,
+    "category": "交易",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/22",
+    "desc": "秀泰全球影城-台中站前",
+    "amount": 603.0,
+    "category": "購物",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/22",
+    "desc": "霧都老火鍋-自由店",
+    "amount": 3527.0,
+    "category": "其他",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/22",
+    "desc": "全家便利商店-台中公園",
+    "amount": 25.0,
+    "category": "餐飲",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/22",
+    "desc": "商線-思維特精品企業行",
+    "amount": 9116.0,
+    "category": "其他",
     "month": "2026/08"
   },
   {
@@ -17794,6 +18004,20 @@
     "month": "2026/08"
   },
   {
+    "date": "2026/08/25",
+    "desc": "國外交易手續費 -APPLE.",
+    "amount": 7.0,
+    "category": "國外手續費",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/25",
+    "desc": "APPLE.COM/BILL",
+    "amount": 455.0,
+    "category": "Apple",
+    "month": "2026/08"
+  },
+  {
     "date": "2026/08/26",
     "desc": "優步福爾摩沙股份有限公司-永保TAIPEI",
     "amount": 209.0,
@@ -17871,6 +18095,20 @@
     "month": "2026/08"
   },
   {
+    "date": "2026/08/27",
+    "desc": "國外交易手續費 -TRADER",
+    "amount": 5.0,
+    "category": "國外手續費",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/27",
+    "desc": "TRADERSCONNECT.COM",
+    "amount": 345.0,
+    "category": "交易",
+    "month": "2026/08"
+  },
+  {
     "date": "2026/08/28",
     "desc": "ANTHROPICO7785 SAN FR",
     "amount": 476.0,
@@ -17896,6 +18134,13 @@
     "desc": "樂購蝦皮-妙雅家居工坊TAIPEI",
     "amount": 1186.0,
     "category": "購物",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/28",
+    "desc": "MANYCHAT.COM",
+    "amount": 21.0,
+    "category": "事業",
     "month": "2026/08"
   },
   {
@@ -17927,6 +18172,27 @@
     "month": "2026/08"
   },
   {
+    "date": "2026/08/29",
+    "desc": "全國加油站中清站",
+    "amount": 314.0,
+    "category": "交通",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/29",
+    "desc": "國外交易手續費 -SUPABA",
+    "amount": 17.0,
+    "category": "國外手續費",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/29",
+    "desc": "SUPABASE",
+    "amount": 1165.0,
+    "category": "AI/SaaS",
+    "month": "2026/08"
+  },
+  {
     "date": "2026/08/30",
     "desc": "樂購蝦皮-HACKEN 07 MERCHANDISTAIPEI",
     "amount": 2680.0,
@@ -17948,6 +18214,20 @@
     "month": "2026/08"
   },
   {
+    "date": "2026/08/30",
+    "desc": "50嵐-大里中興店",
+    "amount": 130.0,
+    "category": "餐飲",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/30",
+    "desc": "統一超商-萬文",
+    "amount": 118.0,
+    "category": "餐飲",
+    "month": "2026/08"
+  },
+  {
     "date": "2026/08/31",
     "desc": "優步福爾摩沙股份有限公司-中天TAIPEI",
     "amount": 592.0,
@@ -17960,5 +18240,3907 @@
     "amount": 458.0,
     "category": "交通",
     "month": "2026/08"
+  },
+  {
+    "date": "2026/08/31",
+    "desc": "國外交易手續費 -APIFY*",
+    "amount": 14.0,
+    "category": "國外手續費",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/31",
+    "desc": "APIFY* INV#20260831096",
+    "amount": 919.0,
+    "category": "AI/SaaS",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/31",
+    "desc": "統一超商-興生",
+    "amount": 20.0,
+    "category": "餐飲",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/31",
+    "desc": "國外交易手續費 -CREATO",
+    "amount": 46.0,
+    "category": "國外手續費",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/08/31",
+    "desc": "Storytelling Challenge",
+    "amount": 3074.0,
+    "category": "投資自己",
+    "month": "2026/08"
+  },
+  {
+    "date": "2026/09/01",
+    "desc": "國外交易手續費 -GOOGLE",
+    "amount": 14.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/01",
+    "desc": "GOOGLE*CLOUD 55WV2C",
+    "amount": 938.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/01",
+    "desc": "全聯福利中心-大里益民",
+    "amount": 772.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/02",
+    "desc": "HOLA官網",
+    "amount": 800.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/03",
+    "desc": "國外交易手續費 -SKOOL.",
+    "amount": 47.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/03",
+    "desc": "SKOOL.COM",
+    "amount": 3146.0,
+    "category": "事業",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/03",
+    "desc": "國外交易手續費 -GOOGLE",
+    "amount": 10.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/03",
+    "desc": "GOOGLE*GOOGLE ONE",
+    "amount": 650.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/04",
+    "desc": "寶雅生活館台中漢口二店",
+    "amount": 160.0,
+    "category": "生活",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/04",
+    "desc": "中油-大里加油站",
+    "amount": 334.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/04",
+    "desc": "優步-UBER EATS 優市TAIPEI",
+    "amount": 1476.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/05",
+    "desc": "國外交易手續費 -STREAM",
+    "amount": 21.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/05",
+    "desc": "STREAMYARD.COM",
+    "amount": 1422.0,
+    "category": "事業",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/05",
+    "desc": "美廉社-台中陳平店",
+    "amount": 321.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/05",
+    "desc": "霧都老火鍋-自由店",
+    "amount": 15638.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/05",
+    "desc": "連加*LINEPAY*CAFTAIPEI",
+    "amount": 310.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/05",
+    "desc": "優步福爾摩沙股份有限公司-中天TAIPEI",
+    "amount": 639.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/06",
+    "desc": "國外交易手續費 -PADDLE",
+    "amount": 14.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/06",
+    "desc": "PADDLE.NET* N8N CLOUD1",
+    "amount": 927.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/06",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 100.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/06",
+    "desc": "ANTHROPIC* CLAUDE SUB",
+    "amount": 6638.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/06",
+    "desc": "無印良品-金典門市",
+    "amount": 2654.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/06",
+    "desc": "全家便利商店台中綠園道",
+    "amount": 114.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/06",
+    "desc": "CHARGESPOT",
+    "amount": 76.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/06",
+    "desc": "國外交易手續費 -APPLE.",
+    "amount": 3.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/06",
+    "desc": "APPLE.COM/BILL",
+    "amount": 220.0,
+    "category": "Apple",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/06",
+    "desc": "優步福爾摩沙股份有限公司-飛狗TAIPEI",
+    "amount": 538.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/06",
+    "desc": "連加*LINEPAY*LUO RI XIAO JITAIPEI",
+    "amount": 2596.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/07",
+    "desc": "國外交易手續費 -TRADER",
+    "amount": 19.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/07",
+    "desc": "TRADERSCONNECT.COM",
+    "amount": 1264.0,
+    "category": "交易",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/07",
+    "desc": "國外交易手續費 -TRIP.C",
+    "amount": 35.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/07",
+    "desc": "TRIP.COM",
+    "amount": 2366.0,
+    "category": "旅行",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/07",
+    "desc": "樂購蝦皮-王偉哲TAIPEI",
+    "amount": 2450.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/07",
+    "desc": "樂購蝦皮-GREYTHEORYTAIPEI",
+    "amount": 612.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/07",
+    "desc": "樂購蝦皮-三次方貿易有限公司TAIPEI",
+    "amount": 934.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/07",
+    "desc": "樂購蝦皮-晚安生活有限公司TAIPEI",
+    "amount": 929.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "國外交易手續費 -OPENAI",
+    "amount": 5.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "OPENAI",
+    "amount": 359.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "樂購蝦皮-蝦皮直營生活",
+    "amount": 6299.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "國外交易手續費 -ROLLT",
+    "amount": 23.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "ROLL TO REEL",
+    "amount": 1545.0,
+    "category": "事業",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "國外交易手續費 -OPENAI",
+    "amount": 7.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "OPENAI",
+    "amount": 497.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "國外交易手續費 -OPENAI",
+    "amount": 3.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "OPENAI",
+    "amount": 193.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "國外交易手續費 -OPENAI",
+    "amount": 4.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "OPENAI",
+    "amount": 243.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "OPENAI",
+    "amount": 214.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "OPENAI",
+    "amount": 314.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "OPENAI",
+    "amount": 189.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "OPENAI",
+    "amount": 170.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "OPENAI",
+    "amount": 200.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "OPENAI",
+    "amount": 174.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "OPENAI",
+    "amount": 209.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "ANTHROPICO7785 SAN FR",
+    "amount": 2012.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "國外交易服務費-2012.00",
+    "amount": 30.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "ANTHROPICO7785 SAN FR",
+    "amount": 566.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "國外交易服務費-566.00",
+    "amount": 9.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "優步-全聯福利中心  豐原成功TAIPEI",
+    "amount": 727.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "樂購蝦皮-優選專業照明燈飾TAIPEI",
+    "amount": 379.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "ANTHROPICO7785 SAN FR",
+    "amount": 554.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "國外交易服務費-554.00",
+    "amount": 9.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "ANTHROPICO7785 SAN FR",
+    "amount": 3189.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "國外交易服務費-3189.00",
+    "amount": 48.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "ANTHROPICO7785 SAN FR",
+    "amount": 591.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/08",
+    "desc": "國外交易服務費-591.00",
+    "amount": 9.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/10",
+    "desc": "優食台灣股份有限公司",
+    "amount": 199.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/10",
+    "desc": "電子化繳費稅遠傳電",
+    "amount": 1002.0,
+    "category": "生活",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/10",
+    "desc": "優步-蛋白盒子健康餐盒 THETAIPEI",
+    "amount": 703.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 21.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 1424.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 5.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 363.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 7.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 451.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 13.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 891.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 450.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 16.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 1052.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 350.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 6.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 374.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 406.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 10.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 639.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 33.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 2216.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 455.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 9.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 570.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 29.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 1948.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 25.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "ANTHROPIC",
+    "amount": 1662.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "國外交易手續費 -METRIC",
+    "amount": 12.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "METRICOOL.COM",
+    "amount": 792.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/11",
+    "desc": "優步-蛋白盒子健康餐盒 THETAIPEI",
+    "amount": 683.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/12",
+    "desc": "食初麵食.茶飲.私房",
+    "amount": 1958.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/12",
+    "desc": "中油-大里加油站",
+    "amount": 168.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/12",
+    "desc": "樂購蝦皮-NULLSE",
+    "amount": 1330.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/12",
+    "desc": "城市車旅台中遠雄新時代",
+    "amount": 50.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/12",
+    "desc": "寶雅生活館台中大魯閣店",
+    "amount": 2341.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/12",
+    "desc": "威秀影城股份有限公司台",
+    "amount": 80.0,
+    "category": "娛樂",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/12",
+    "desc": "香港商英特拉股份有限公",
+    "amount": 400.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/12",
+    "desc": "國外交易手續費 -P.SKOO",
+    "amount": 13.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/12",
+    "desc": "P.SKOOL.COM/VLSVM",
+    "amount": 854.0,
+    "category": "事業",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/12",
+    "desc": "食初麵食.茶飲.私房",
+    "amount": 200.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/12",
+    "desc": "威秀影城股份有限公司台",
+    "amount": 865.0,
+    "category": "娛樂",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/12",
+    "desc": "優步福爾摩沙股份有限公司-永保TAIPEI",
+    "amount": 162.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/12",
+    "desc": "優步福爾摩沙股份有限公司-中華TAIPEI",
+    "amount": 323.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/12",
+    "desc": "優步福爾摩沙股份有限公司-中天TAIPEI",
+    "amount": 337.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/13",
+    "desc": "樂購蝦皮-AAA080",
+    "amount": 934.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/13",
+    "desc": "統一超商-新里",
+    "amount": 260.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/13",
+    "desc": "優步-UBER EATS 優市TAIPEI",
+    "amount": 915.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/13",
+    "desc": "連加*連加*酉直 拉麵&MITAIPEI",
+    "amount": 2098.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/13",
+    "desc": "優步福爾摩沙股份有限公司-雅客TAIPEI",
+    "amount": 591.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/13",
+    "desc": "優步-逢甲阿郎 立新店TAIPEI",
+    "amount": 738.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/13",
+    "desc": "優步-阿宏師涼麵 嘉義雞肉飯總TAIPEI",
+    "amount": 208.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/15",
+    "desc": "樂購蝦皮-玩樂之心工作",
+    "amount": 1100.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/15",
+    "desc": "國外交易手續費 -TRIP.C",
+    "amount": 25.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/15",
+    "desc": "TRIP.COM",
+    "amount": 1658.0,
+    "category": "旅行",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/15",
+    "desc": "優步福爾摩沙股份有限公司TAIPEI",
+    "amount": 311.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/15",
+    "desc": "優步-蛋白盒子健康餐盒 THETAIPEI",
+    "amount": 729.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/15",
+    "desc": "統一超商-新里",
+    "amount": 25.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/15",
+    "desc": "樂購蝦皮-曾婕茵",
+    "amount": 1036.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/15",
+    "desc": "藍新-READMOO讀",
+    "amount": 616.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/15",
+    "desc": "WORLDGY",
+    "amount": 888.0,
+    "category": "健身",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/15",
+    "desc": "高鐵智慧型手機IPHO",
+    "amount": 700.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/16",
+    "desc": "優步福爾摩沙股份有限公司-中天TAIPEI",
+    "amount": 476.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/16",
+    "desc": "連加*LINE GOTAIPEI",
+    "amount": 150.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/16",
+    "desc": "優步福爾摩沙股份有限公司-飛狗TAIPEI",
+    "amount": 459.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/16",
+    "desc": "優步福爾摩沙股份有限公司-中天TAIPEI",
+    "amount": 418.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/16",
+    "desc": "優步福爾摩沙股份有限公司-Q TAIPEI",
+    "amount": 133.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/16",
+    "desc": "統一超商-仕吉",
+    "amount": 314.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/16",
+    "desc": "JSTREAM",
+    "amount": 17799.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/16",
+    "desc": "國外交易手續費 -AMAZON",
+    "amount": 26.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/16",
+    "desc": "AMAZON.CO.JP",
+    "amount": 1732.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/16",
+    "desc": "全家便利商店-台中新高",
+    "amount": 100.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/16",
+    "desc": "統一超商-統領",
+    "amount": 35.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/16",
+    "desc": "萊爾富-信義市府站",
+    "amount": 59.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/17",
+    "desc": "優步福爾摩沙股份有限公司-Q TAIPEI",
+    "amount": 75.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/17",
+    "desc": "優步福爾摩沙股份有限公司-皇冠TAIPEI",
+    "amount": 216.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/17",
+    "desc": "連加*LINEPAY*ALLIE MILK TEATAIPEI",
+    "amount": 140.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/17",
+    "desc": "連加*連加*云滇過橋米線敦化TAIPEI",
+    "amount": 570.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/17",
+    "desc": "富逸旅趣-大巨蛋館",
+    "amount": 2000.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/17",
+    "desc": "統一超商-統領",
+    "amount": 118.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/18",
+    "desc": "優步福爾摩沙股份有限公司-Q TAIPEI",
+    "amount": 115.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/18",
+    "desc": "連加*連加*摩斯漢堡TAIPEI",
+    "amount": 125.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/18",
+    "desc": "優步福爾摩沙股份有限公司-皇冠TAIPEI",
+    "amount": 174.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/18",
+    "desc": "優步福爾摩沙股份有限公司-Q TAIPEI",
+    "amount": 210.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/18",
+    "desc": "優步福爾摩沙股份有限公司-Q TAIPEI",
+    "amount": 202.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/18",
+    "desc": "全家便利商店通昌店",
+    "amount": 35.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/18",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 10.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/18",
+    "desc": "ANTHROPIC",
+    "amount": 670.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/18",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 19.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/18",
+    "desc": "ANTHROPIC",
+    "amount": 1262.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/18",
+    "desc": "NO。5CAFE",
+    "amount": 63.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/18",
+    "desc": "NO。5CAFE",
+    "amount": 612.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/18",
+    "desc": "台灣大車隊14314-",
+    "amount": 380.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/18",
+    "desc": "高鐵台北站",
+    "amount": 700.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/19",
+    "desc": "優步-POK?MPOK?M 波TAIPEI",
+    "amount": 501.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/19",
+    "desc": "優步福爾摩沙股份有限公司-雅客TAIPEI",
+    "amount": 628.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/19",
+    "desc": "國外交易手續費 -NAME-C",
+    "amount": 9.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/19",
+    "desc": "NAME-CHEAP.COM* NBHPA5",
+    "amount": 596.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/19",
+    "desc": "國外交易手續費 -APPLE.",
+    "amount": 7.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/19",
+    "desc": "APPLE.COM/BILL",
+    "amount": 490.0,
+    "category": "Apple",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/19",
+    "desc": "50嵐-大里中興店",
+    "amount": 130.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/20",
+    "desc": "優步福爾摩沙股份有限公司-中天TAIPEI",
+    "amount": 248.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/20",
+    "desc": "優步福爾摩沙股份有限公司-飛狗TAIPEI",
+    "amount": 702.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/20",
+    "desc": "秀泰全球影城-台中文心A9519 TAIPEI",
+    "amount": 516.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/20",
+    "desc": "優步福爾摩沙股份有限公司-飛狗TAIPEI",
+    "amount": 231.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/20",
+    "desc": "秀泰全球影城股份有限公",
+    "amount": 1253.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/20",
+    "desc": "MOS-大里中興門市(",
+    "amount": 2.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/20",
+    "desc": "MOS-大里中興門市(",
+    "amount": 165.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/20",
+    "desc": "MOS-大里中興店(K",
+    "amount": 465.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/20",
+    "desc": "PCHOME1",
+    "amount": 2305.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/21",
+    "desc": "優步福爾摩沙股份有限公司-中天TAIPEI",
+    "amount": 567.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/21",
+    "desc": "國外交易手續費 -TRADEZ",
+    "amount": 29.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/21",
+    "desc": "TRADEZELLA",
+    "amount": 1947.0,
+    "category": "交易",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/21",
+    "desc": "統一超商-新里",
+    "amount": 25.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/22",
+    "desc": "優步-暗巷烤雞 總店TAIPEI",
+    "amount": 637.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/22",
+    "desc": "統一超商-內鑫",
+    "amount": 84.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/22",
+    "desc": "國外交易手續費 -TRADIN",
+    "amount": 3.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/22",
+    "desc": "TRADINGVIEWV*PRODUCT",
+    "amount": 233.0,
+    "category": "交易",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/22",
+    "desc": "國外交易手續費 -DISNEY",
+    "amount": 4.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/22",
+    "desc": "DISNEY PLUS",
+    "amount": 285.0,
+    "category": "娛樂",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/23",
+    "desc": "國外交易手續費 -SKOOL.",
+    "amount": 4.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/23",
+    "desc": "SKOOL.COM",
+    "amount": 285.0,
+    "category": "事業",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/24",
+    "desc": "繳交115年09月份電話費  09637***56",
+    "amount": 599.0,
+    "category": "生活",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/24",
+    "desc": "優步-蛋白盒子健康餐盒 THETAIPEI",
+    "amount": 683.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/24",
+    "desc": "優步福爾摩沙股份有限公司-飛狗TAIPEI",
+    "amount": 639.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/24",
+    "desc": "優步-COMEBUY 台中太平TAIPEI",
+    "amount": 241.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/24",
+    "desc": "寶雅生活館台中漢口二店",
+    "amount": 160.0,
+    "category": "生活",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/24",
+    "desc": "統一超商-庄鎂",
+    "amount": 84.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/25",
+    "desc": "台灣麥當勞餐廳-200",
+    "amount": 442.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/25",
+    "desc": "富邦MOMO-EC",
+    "amount": 299.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/25",
+    "desc": "國外交易手續費 -APPLE.",
+    "amount": 7.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/25",
+    "desc": "APPLE.COM/BILL",
+    "amount": 455.0,
+    "category": "Apple",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/25",
+    "desc": "大港倉410",
+    "amount": 528.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/25",
+    "desc": "統一超商-新育才",
+    "amount": 87.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/25",
+    "desc": "中油-大里加油站",
+    "amount": 235.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/26",
+    "desc": "優步福爾摩沙股份有限公司-中華TAIPEI",
+    "amount": 386.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/26",
+    "desc": "連加*LINEPAY*JUNSHENG CULTUTAIPEI",
+    "amount": 121.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/26",
+    "desc": "優步福爾摩沙股份有限公司-高雄TAIPEI",
+    "amount": 175.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/26",
+    "desc": "優步福爾摩沙股份有限公司-高雄TAIPEI",
+    "amount": 257.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/26",
+    "desc": "蔦松系統有限公司成功路",
+    "amount": 100.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/26",
+    "desc": "統一超商-府前海安",
+    "amount": 206.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/26",
+    "desc": "嘟嘟房高雄駁二站",
+    "amount": 800.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/26",
+    "desc": "樂購蝦皮-QAGEWU",
+    "amount": 1889.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/26",
+    "desc": "統一超商-柴山",
+    "amount": 139.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "連加*台南大遠百威秀影TAIPEI",
+    "amount": 1396.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "優步福爾摩沙股份有限公司-中華TAIPEI",
+    "amount": 172.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "優步-谷哥鹽水雞 金華店TAIPEI",
+    "amount": 283.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "優步福爾摩沙股份有限公司-中華TAIPEI",
+    "amount": 343.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "優步福爾摩沙股份有限公司-港龍TAIPEI",
+    "amount": 100.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "南紡購物中心",
+    "amount": 139.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "南紡購物中心",
+    "amount": 278.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "統一超商-南醫",
+    "amount": 345.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "MIACBON台南夢",
+    "amount": 114.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "南紡購物中心",
+    "amount": 46.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "帕鉑文旅",
+    "amount": 3643.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "南紡購物中心",
+    "amount": 175.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "南紡購物中心",
+    "amount": 434.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "統一超商-立東",
+    "amount": 95.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/27",
+    "desc": "威秀影城股份有限公司台",
+    "amount": 160.0,
+    "category": "娛樂",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/28",
+    "desc": "優步-家 SUKIYA 大TAIPEI",
+    "amount": 1012.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/28",
+    "desc": "國外交易手續費 -MANYCH",
+    "amount": 14.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/28",
+    "desc": "MANYCHAT.COM",
+    "amount": 962.0,
+    "category": "事業",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/28",
+    "desc": "台糖虎山加油站",
+    "amount": 1300.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/28",
+    "desc": "城市車旅—線上繳費",
+    "amount": 80.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/28",
+    "desc": "統一超商-奇美博",
+    "amount": 90.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/28",
+    "desc": "統一超商-奇美博",
+    "amount": 254.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/28",
+    "desc": "統一超商-奇美博",
+    "amount": 35.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/28",
+    "desc": "樂購蝦皮-SUNSUN",
+    "amount": 203.0,
+    "category": "購物",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/28",
+    "desc": "統一超商-興生",
+    "amount": 822.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/28",
+    "desc": "統一超商-興生",
+    "amount": 400.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/29",
+    "desc": "優步福爾摩沙股份有限公司-飛狗TAIPEI",
+    "amount": 621.0,
+    "category": "交通",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/29",
+    "desc": "遠雄廣場台中",
+    "amount": 2982.0,
+    "category": "其他",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/29",
+    "desc": "國外交易手續費 -SUPABA",
+    "amount": 18.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/29",
+    "desc": "SUPABASE",
+    "amount": 1168.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/30",
+    "desc": "優步-POK?MPOK?M 波TAIPEI",
+    "amount": 576.0,
+    "category": "餐飲",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/30",
+    "desc": "國外交易手續費 -APIFY*",
+    "amount": 14.0,
+    "category": "國外手續費",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/09/30",
+    "desc": "APIFY* INV#20260930256",
+    "amount": 924.0,
+    "category": "AI/SaaS",
+    "month": "2026/09"
+  },
+  {
+    "date": "2026/10/01",
+    "desc": "優步-蛋白盒子健康餐盒 THETAIPEI",
+    "amount": 897.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/01",
+    "desc": "國外交易手續費 -GOOGLE",
+    "amount": 4.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/01",
+    "desc": "GOOGLE*CLOUD DNKVKG",
+    "amount": 242.0,
+    "category": "AI/SaaS",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/02",
+    "desc": "優步-蛋白盒子健康餐盒 THETAIPEI",
+    "amount": 592.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/02",
+    "desc": "國外交易手續費 -OPENAI",
+    "amount": 9.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/02",
+    "desc": "OPENAI",
+    "amount": 583.0,
+    "category": "AI/SaaS",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/02",
+    "desc": "統一超商-新里",
+    "amount": 25.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/02",
+    "desc": "國外交易手續費 -TRADER",
+    "amount": 2.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/02",
+    "desc": "TRADERSCONNECT.COM",
+    "amount": 106.0,
+    "category": "交易",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/03",
+    "desc": "優步福爾摩沙股份有限公司-飛狗TAIPEI",
+    "amount": 633.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/03",
+    "desc": "全家便利商店台中惠春店",
+    "amount": 206.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/03",
+    "desc": "刁民酸菜魚—公益店",
+    "amount": 1407.0,
+    "category": "其他",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/03",
+    "desc": "全家便利商店台中惠春店",
+    "amount": 45.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/03",
+    "desc": "全家便利商店台中惠春店",
+    "amount": 449.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/03",
+    "desc": "統一超商-興生",
+    "amount": 463.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/04",
+    "desc": "國外交易手續費 -GOOGLE",
+    "amount": 10.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/04",
+    "desc": "GOOGLE G1AI101M",
+    "amount": 650.0,
+    "category": "其他",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/04",
+    "desc": "築間燒肉本命-台中大里",
+    "amount": 2174.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/04",
+    "desc": "優步福爾摩沙股份有限公司-永保TAIPEI",
+    "amount": 570.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/05",
+    "desc": "國外交易手續費 -OPENAI",
+    "amount": 10.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/05",
+    "desc": "OPENAI",
+    "amount": 669.0,
+    "category": "AI/SaaS",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/05",
+    "desc": "國外交易手續費 -STREAM",
+    "amount": 21.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/05",
+    "desc": "STREAMYARD.COM",
+    "amount": 1433.0,
+    "category": "事業",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/05",
+    "desc": "優步-蛋白盒子健康餐盒 THETAIPEI",
+    "amount": 608.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/06",
+    "desc": "電子化繳費稅遠傳電",
+    "amount": 1002.0,
+    "category": "生活",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/06",
+    "desc": "國外交易手續費 -PADDLE",
+    "amount": 14.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/06",
+    "desc": "PADDLE.NET* N8N CLOUD1",
+    "amount": 901.0,
+    "category": "AI/SaaS",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/06",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 100.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/06",
+    "desc": "ANTHROPIC* CLAUDE SUB",
+    "amount": 6669.0,
+    "category": "AI/SaaS",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/06",
+    "desc": "統一超商-新里",
+    "amount": 25.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/06",
+    "desc": "優步-UBER EATS 優市TAIPEI",
+    "amount": 871.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/07",
+    "desc": "全家便利商店-台中美美",
+    "amount": 119.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/07",
+    "desc": "所勤美店",
+    "amount": 1793.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/07",
+    "desc": "國外交易手續費 -TRADER",
+    "amount": 29.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/07",
+    "desc": "TRADERSCONNECT.COM",
+    "amount": 1907.0,
+    "category": "交易",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/07",
+    "desc": "樂購蝦皮-蝦皮訂閱服務TAIPEI",
+    "amount": 365.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/08",
+    "desc": "SOZAI",
+    "amount": 3839.0,
+    "category": "其他",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/09",
+    "desc": "國外交易手續費 -APPLE.",
+    "amount": 7.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/09",
+    "desc": "APPLE.COM/BILL",
+    "amount": 490.0,
+    "category": "Apple",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/09",
+    "desc": "LULO",
+    "amount": 2662.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/09",
+    "desc": "中油-大里加油站",
+    "amount": 225.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/10",
+    "desc": "優食台灣股份有限公司",
+    "amount": 199.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/10",
+    "desc": "優步-UBER EATS 優市TAIPEI",
+    "amount": 1308.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/10",
+    "desc": "優步福爾摩沙股份有限公司-中天TAIPEI",
+    "amount": 689.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/11",
+    "desc": "國外交易手續費 -METRIC",
+    "amount": 12.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/11",
+    "desc": "METRICOOL.COM",
+    "amount": 800.0,
+    "category": "其他",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/11",
+    "desc": "國外交易手續費 -OPENAI",
+    "amount": 10.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/11",
+    "desc": "OPENAI",
+    "amount": 692.0,
+    "category": "AI/SaaS",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/11",
+    "desc": "海底撈火鍋台中廣三SO",
+    "amount": 4058.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/12",
+    "desc": "CAMA太平樹孝店",
+    "amount": 100.0,
+    "category": "其他",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/12",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 10.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/12",
+    "desc": "ANTHROPIC",
+    "amount": 677.0,
+    "category": "AI/SaaS",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/12",
+    "desc": "CAMA太平樹孝店",
+    "amount": 80.0,
+    "category": "其他",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/12",
+    "desc": "CHARGESPOT",
+    "amount": 38.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/12",
+    "desc": "AROITHAI泰",
+    "amount": 1295.0,
+    "category": "其他",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/12",
+    "desc": "優步福爾摩沙股份有限公司-永保TAIPEI",
+    "amount": 534.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/13",
+    "desc": "國外交易手續費 -TOPSTE",
+    "amount": 75.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/13",
+    "desc": "TOPSTEP",
+    "amount": 5000.0,
+    "category": "Prop Firm",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/13",
+    "desc": "樂購蝦皮-PARKCO",
+    "amount": 629.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/13",
+    "desc": "統一超商-新里",
+    "amount": 390.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/14",
+    "desc": "優步-全聯福利中心 大里新芳TAIPEI",
+    "amount": 763.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/15",
+    "desc": "國外交易手續費 -TOPSTE",
+    "amount": 101.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/15",
+    "desc": "TOPSTEP",
+    "amount": 6724.0,
+    "category": "Prop Firm",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/15",
+    "desc": "WORLDGY",
+    "amount": 888.0,
+    "category": "健身",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/15",
+    "desc": "國外交易手續費 -NAME-C",
+    "amount": 7.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/15",
+    "desc": "NAME-CHEAP.COM* 5IRMMC",
+    "amount": 480.0,
+    "category": "AI/SaaS",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/16",
+    "desc": "優步福爾摩沙股份有限公司-飛狗TAIPEI",
+    "amount": 681.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/16",
+    "desc": "優步-全聯福利中心 大里新芳TAIPEI",
+    "amount": 820.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/16",
+    "desc": "優步-暗巷烤雞 總店TAIPEI",
+    "amount": 674.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/16",
+    "desc": "國外交易手續費 -TOPSTE",
+    "amount": 102.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/16",
+    "desc": "TOPSTEP",
+    "amount": 6772.0,
+    "category": "Prop Firm",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/17",
+    "desc": "優步福爾摩沙股份有限公司-中天TAIPEI",
+    "amount": 278.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/17",
+    "desc": "新光三越百貨台中中港店",
+    "amount": 359.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/17",
+    "desc": "新光三越百貨台中中港店",
+    "amount": 985.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/17",
+    "desc": "新光三越百貨臺中中港店",
+    "amount": 250.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/18",
+    "desc": "優步福爾摩沙股份有限公司-飛狗TAIPEI",
+    "amount": 592.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/18",
+    "desc": "優步福爾摩沙股份有限公司-中天TAIPEI",
+    "amount": 137.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/18",
+    "desc": "中油-大里加油站",
+    "amount": 225.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/18",
+    "desc": "全家便利商店大里永興店",
+    "amount": 528.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/19",
+    "desc": "優步-秧米 YUMEAT 台中TAIPEI",
+    "amount": 589.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/19",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 10.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/19",
+    "desc": "ANTHROPIC",
+    "amount": 686.0,
+    "category": "AI/SaaS",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/19",
+    "desc": "國外交易手續費 -TOPSTE",
+    "amount": 43.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/19",
+    "desc": "TOPSTEP",
+    "amount": 2896.0,
+    "category": "Prop Firm",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/20",
+    "desc": "優步福爾摩沙股份有限公司-永保TAIPEI",
+    "amount": 675.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/20",
+    "desc": "優步福爾摩沙股份有限公司-飛狗TAIPEI",
+    "amount": 458.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/20",
+    "desc": "樂購蝦皮-114239",
+    "amount": 948.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/20",
+    "desc": "平祿壽司",
+    "amount": 1340.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/20",
+    "desc": "國外交易手續費 -TOPSTE",
+    "amount": 77.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/20",
+    "desc": "TOPSTEP",
+    "amount": 5110.0,
+    "category": "Prop Firm",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/21",
+    "desc": "優步-蛋白盒子健康餐盒 THETAIPEI",
+    "amount": 616.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/21",
+    "desc": "國外交易手續費 -TOPSTE",
+    "amount": 77.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/21",
+    "desc": "TOPSTEP",
+    "amount": 5110.0,
+    "category": "Prop Firm",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/21",
+    "desc": "國外交易手續費 -WHOP*T",
+    "amount": 196.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/21",
+    "desc": "WHOP*TTRADES MENTORSHI",
+    "amount": 13065.0,
+    "category": "其他",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/21",
+    "desc": "國外交易手續費 -TRADEZ",
+    "amount": 30.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/21",
+    "desc": "TRADEZELLA",
+    "amount": 1988.0,
+    "category": "交易",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/22",
+    "desc": "優步-POK?MPOK?M 波TAIPEI",
+    "amount": 699.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/22",
+    "desc": "優步-全聯福利中心大",
+    "amount": 2501.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/22",
+    "desc": "統一超商-新里",
+    "amount": 427.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/22",
+    "desc": "國外交易手續費 -DISNEY",
+    "amount": 4.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/22",
+    "desc": "DISNEY PLUS",
+    "amount": 285.0,
+    "category": "娛樂",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/22",
+    "desc": "國外交易手續費 -TRADIN",
+    "amount": 4.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/22",
+    "desc": "TRADINGVIEWV*PRODUCT",
+    "amount": 238.0,
+    "category": "交易",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/23",
+    "desc": "繳交115年10月份電話費  09637***56",
+    "amount": 600.0,
+    "category": "生活",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/23",
+    "desc": "國外交易手續費 -SKOOL.",
+    "amount": 4.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/23",
+    "desc": "SKOOL.COM",
+    "amount": 293.0,
+    "category": "事業",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/23",
+    "desc": "統一超商-興生",
+    "amount": 390.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/24",
+    "desc": "連加*連加*酉直 拉麵&MITAIPEI",
+    "amount": 2273.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/24",
+    "desc": "樂購蝦皮-INKU36",
+    "amount": 328.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/24",
+    "desc": "樂購蝦皮-S96575",
+    "amount": 935.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/24",
+    "desc": "義美股份有限公司-大里",
+    "amount": 157.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/24",
+    "desc": "統一超商-新里",
+    "amount": 163.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/24",
+    "desc": "優步-中天衛星車隊",
+    "amount": 624.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/25",
+    "desc": "秀泰全球影城股份有限公",
+    "amount": 1229.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/25",
+    "desc": "統一超商-庄鎂",
+    "amount": 141.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/25",
+    "desc": "秀泰廣場台中文心店(美",
+    "amount": 1454.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/25",
+    "desc": "優步-統一超商巧聖門",
+    "amount": 190.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/25",
+    "desc": "秀泰廣場台中文心店(美",
+    "amount": 577.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/25",
+    "desc": "國外交易手續費 -APPLE.",
+    "amount": 7.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/25",
+    "desc": "APPLE.COM/BILL",
+    "amount": 455.0,
+    "category": "Apple",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/25",
+    "desc": "國外交易手續費 -APPLE.",
+    "amount": 3.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/25",
+    "desc": "APPLE.COM/BILL",
+    "amount": 220.0,
+    "category": "Apple",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/26",
+    "desc": "優步福爾摩沙股份有限公司-永保TAIPEI",
+    "amount": 587.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/26",
+    "desc": "國外交易手續費 -TOPSTE",
+    "amount": 76.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/26",
+    "desc": "TOPSTEP",
+    "amount": 5099.0,
+    "category": "Prop Firm",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/27",
+    "desc": "優步-蛋白盒子健康餐盒 THETAIPEI",
+    "amount": 544.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/27",
+    "desc": "樂購蝦皮-伯宏商行",
+    "amount": 780.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/27",
+    "desc": "樂購蝦皮-顏辰羽",
+    "amount": 331.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/27",
+    "desc": "統一超商-新里",
+    "amount": 25.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/27",
+    "desc": "國外交易手續費 -TOPSTE",
+    "amount": 77.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/27",
+    "desc": "TOPSTEP",
+    "amount": 5100.0,
+    "category": "Prop Firm",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/28",
+    "desc": "藍新-READMOO讀",
+    "amount": 345.0,
+    "category": "其他",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/28",
+    "desc": "優步-中華大車隊",
+    "amount": 208.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/28",
+    "desc": "寶雅生活館台中漢口二店",
+    "amount": 180.0,
+    "category": "生活",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/28",
+    "desc": "RISORISO里頌",
+    "amount": 3989.0,
+    "category": "其他",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/28",
+    "desc": "優步-永保車隊",
+    "amount": 343.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/28",
+    "desc": "國外交易手續費 -MANYCH",
+    "amount": 12.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/28",
+    "desc": "MANYCHAT.COM",
+    "amount": 811.0,
+    "category": "事業",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/29",
+    "desc": "國外交易手續費 -TRIP.C",
+    "amount": 344.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/29",
+    "desc": "TRIP.COM",
+    "amount": 22910.0,
+    "category": "旅行",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/29",
+    "desc": "國外交易手續費 -SUPABA",
+    "amount": 18.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/29",
+    "desc": "SUPABASE",
+    "amount": 1170.0,
+    "category": "AI/SaaS",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/29",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 10.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/29",
+    "desc": "ANTHROPIC",
+    "amount": 685.0,
+    "category": "AI/SaaS",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/29",
+    "desc": "優步-蛋白盒子健康餐盒",
+    "amount": 692.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/29",
+    "desc": "統一超商-新里",
+    "amount": 427.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/29",
+    "desc": "優步-中天衛星車隊",
+    "amount": 289.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/29",
+    "desc": "老裁縫咖啡餐館",
+    "amount": 946.0,
+    "category": "其他",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/29",
+    "desc": "藍新-READMOO讀",
+    "amount": 861.0,
+    "category": "其他",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/29",
+    "desc": "國外交易手續費 -ANT*TR",
+    "amount": 278.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/29",
+    "desc": "ANT*TRIP.COM",
+    "amount": 18542.0,
+    "category": "旅行",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/30",
+    "desc": "優步福爾摩沙股份有限公司-永保TAIPEI",
+    "amount": 631.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/30",
+    "desc": "優步-POK囗POK囗",
+    "amount": 699.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/30",
+    "desc": "國外交易手續費 -SHOPEE",
+    "amount": 18.0,
+    "category": "國外手續費",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/30",
+    "desc": "SHOPEEPAY (FOR SHOPEE)",
+    "amount": 1219.0,
+    "category": "其他",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/30",
+    "desc": "樂購蝦皮-GENOCI",
+    "amount": 2284.0,
+    "category": "購物",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/31",
+    "desc": "優步-秧米 YUMEAT 台中TAIPEI",
+    "amount": 731.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/31",
+    "desc": "格上租車-共享APP",
+    "amount": 817.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/31",
+    "desc": "全家便利商店伸港新港店",
+    "amount": 239.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/31",
+    "desc": "全家便利商店伸港新港店",
+    "amount": 277.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/31",
+    "desc": "統一超商-和冠",
+    "amount": 292.0,
+    "category": "餐飲",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/31",
+    "desc": "台灣麥當勞餐廳-200",
+    "amount": 311.0,
+    "category": "其他",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/10/31",
+    "desc": "格上租車-共享APP",
+    "amount": 864.0,
+    "category": "交通",
+    "month": "2026/10"
+  },
+  {
+    "date": "2026/11/01",
+    "desc": "優步-UBER EATS 優市TAIPEI",
+    "amount": 673.0,
+    "category": "餐飲",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/01",
+    "desc": "國外交易手續費 -GOOGLE",
+    "amount": 4.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/01",
+    "desc": "GOOGLE*CLOUD 25QW9S",
+    "amount": 248.0,
+    "category": "AI/SaaS",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/01",
+    "desc": "50嵐-員林三民東店",
+    "amount": 65.0,
+    "category": "餐飲",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/01",
+    "desc": "國外交易手續費 -TOPSTE",
+    "amount": 77.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/01",
+    "desc": "TOPSTEP",
+    "amount": 5102.0,
+    "category": "Prop Firm",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/01",
+    "desc": "格上租車-共享APP",
+    "amount": 686.0,
+    "category": "交通",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/01",
+    "desc": "全家便利商店大里大功店",
+    "amount": 104.0,
+    "category": "餐飲",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/02",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 11.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/02",
+    "desc": "ANTHROPIC",
+    "amount": 702.0,
+    "category": "AI/SaaS",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/02",
+    "desc": "國外交易手續費 -TOPSTE",
+    "amount": 77.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/02",
+    "desc": "TOPSTEP",
+    "amount": 5102.0,
+    "category": "Prop Firm",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/02",
+    "desc": "優步-飛狗衛星車隊",
+    "amount": 589.0,
+    "category": "交通",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/03",
+    "desc": "國外交易手續費 -BKG*HO",
+    "amount": 303.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/03",
+    "desc": "BKG*HOTEL AT BOOKING.C",
+    "amount": 20181.0,
+    "category": "旅行",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/03",
+    "desc": "秀泰全球影城-台中文心",
+    "amount": 216.0,
+    "category": "購物",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/03",
+    "desc": "中油-大里加油站",
+    "amount": 179.0,
+    "category": "交通",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/03",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 10.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/03",
+    "desc": "ANTHROPIC",
+    "amount": 687.0,
+    "category": "AI/SaaS",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/03",
+    "desc": "秀泰全球影城股份有限公",
+    "amount": 999.0,
+    "category": "購物",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/04",
+    "desc": "統一超商-新里",
+    "amount": 468.0,
+    "category": "餐飲",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/04",
+    "desc": "國外交易手續費 -GOOGLE",
+    "amount": 10.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/04",
+    "desc": "GOOGLE ONE",
+    "amount": 650.0,
+    "category": "其他",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/04",
+    "desc": "統一超商-新里",
+    "amount": 1416.0,
+    "category": "餐飲",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/04",
+    "desc": "全家便利商店台中鼎豐店",
+    "amount": 52.0,
+    "category": "餐飲",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/05",
+    "desc": "國外交易手續費 -STREAM",
+    "amount": 22.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/05",
+    "desc": "STREAMYARD.COM",
+    "amount": 1480.0,
+    "category": "事業",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/05",
+    "desc": "優步-全聯福利中心大",
+    "amount": 631.0,
+    "category": "餐飲",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/06",
+    "desc": "國外交易手續費 -PADDLE",
+    "amount": 14.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/06",
+    "desc": "PADDLE.NET* N8N CLOUD1",
+    "amount": 938.0,
+    "category": "AI/SaaS",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/06",
+    "desc": "國外交易手續費 -VIATOR",
+    "amount": 239.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/06",
+    "desc": "VIATOR* IT-1844412071",
+    "amount": 15964.0,
+    "category": "其他",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/06",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 104.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/06",
+    "desc": "ANTHROPIC* CLAUDE SUB",
+    "amount": 6939.0,
+    "category": "AI/SaaS",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/06",
+    "desc": "優步-暗巷烤雞總店",
+    "amount": 674.0,
+    "category": "餐飲",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/06",
+    "desc": "國外交易手續費 -EVAAI",
+    "amount": 27.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/06",
+    "desc": "EVA AIR 6954567194325",
+    "amount": 1818.0,
+    "category": "其他",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/06",
+    "desc": "國外交易手續費 -STARLU",
+    "amount": 5.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/06",
+    "desc": "STARLUX AIRL1894201481487",
+    "amount": 334.0,
+    "category": "旅行",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/06",
+    "desc": "STARLUX AIRL1894201481488",
+    "amount": 334.0,
+    "category": "旅行",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/07",
+    "desc": "國外交易手續費 -TRADER",
+    "amount": 30.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/07",
+    "desc": "TRADERSCONNECT.COM",
+    "amount": 2002.0,
+    "category": "交易",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/08",
+    "desc": "國外交易手續費 -APPLE.",
+    "amount": 45.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/08",
+    "desc": "APPLE.COM/BILL",
+    "amount": 2990.0,
+    "category": "Apple",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/08",
+    "desc": "全家便利商店大里大功店",
+    "amount": 575.0,
+    "category": "餐飲",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/09",
+    "desc": "國外交易手續費 -APPLE.",
+    "amount": 7.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/09",
+    "desc": "APPLE.COM/BILL",
+    "amount": 490.0,
+    "category": "Apple",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/10",
+    "desc": "哈塔牛排-太平店",
+    "amount": 1373.0,
+    "category": "其他",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/10",
+    "desc": "國外交易手續費 -TRADIN",
+    "amount": 12.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/10",
+    "desc": "TRADINGVIEWV*PRODUCT",
+    "amount": 828.0,
+    "category": "交易",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/10",
+    "desc": "優食台灣股份有限公司",
+    "amount": 199.0,
+    "category": "餐飲",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/11",
+    "desc": "國外交易手續費 -GOOGLE",
+    "amount": 2.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/11",
+    "desc": "GOOGLE*CLOUD L865SJ",
+    "amount": 150.0,
+    "category": "AI/SaaS",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/11",
+    "desc": "國外交易手續費 -METRIC",
+    "amount": 12.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/11",
+    "desc": "METRICOOL.COM",
+    "amount": 827.0,
+    "category": "其他",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/12",
+    "desc": "國外交易手續費 -ANTHRO",
+    "amount": 10.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/12",
+    "desc": "ANTHROPIC",
+    "amount": 692.0,
+    "category": "AI/SaaS",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/13",
+    "desc": "肝新",
+    "amount": 1870.0,
+    "category": "餐飲",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/13",
+    "desc": "統一超商-新里",
+    "amount": 25.0,
+    "category": "餐飲",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/14",
+    "desc": "國外交易手續費 -CANVA*",
+    "amount": 54.0,
+    "category": "國外手續費",
+    "month": "2026/11"
+  },
+  {
+    "date": "2026/11/14",
+    "desc": "CANVA* I05065-15626354",
+    "amount": 3600.0,
+    "category": "事業",
+    "month": "2026/11"
+  },
+  {
+    "amount": 6898.0,
+    "category": "Prop Firm",
+    "date": "2026/11/16",
+    "desc": "TOPSTEP",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 380.0,
+    "category": "生活",
+    "date": "2026/11/16",
+    "desc": "NETFLIX.COM",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 672.0,
+    "category": "餐飲",
+    "date": "2026/11/17",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 200.0,
+    "category": "餐飲",
+    "date": "2026/11/19",
+    "desc": "星巴克 大里門市",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 714.0,
+    "category": "餐飲",
+    "date": "2026/11/20",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 40.0,
+    "category": "生活",
+    "date": "2026/11/20",
+    "desc": "寶雅生活館台中漢口二店",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 645.0,
+    "category": "交通",
+    "date": "2026/11/20",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 416.0,
+    "category": "餐飲",
+    "date": "2026/11/20",
+    "desc": "統一超商-新里",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 6499.0,
+    "category": "餐飲",
+    "date": "2026/11/21",
+    "desc": "人杰老四川餐飲管理顧問股份有",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 382.0,
+    "category": "餐飲",
+    "date": "2026/11/21",
+    "desc": "統一超商-新里",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 2023.0,
+    "category": "交易",
+    "date": "2026/11/22",
+    "desc": "TRADEZELLA",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 243.0,
+    "category": "交易",
+    "date": "2026/11/22",
+    "desc": "TRADINGVIEWV*PRODUCT",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 508.0,
+    "category": "餐飲",
+    "date": "2026/11/22",
+    "desc": "統一超商-庄鎂",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 4442.0,
+    "category": "娛樂",
+    "date": "2026/11/22",
+    "desc": "DECATHLON迪卡儂北屯",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 49.0,
+    "category": "餐飲",
+    "date": "2026/11/22",
+    "desc": "統一超商-庄鎂",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 519.0,
+    "category": "餐飲",
+    "date": "2026/11/22",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 66.0,
+    "category": "餐飲",
+    "date": "2026/11/22",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 285.0,
+    "category": "娛樂",
+    "date": "2026/11/22",
+    "desc": "DISNEY PLUS",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 198.0,
+    "category": "餐飲",
+    "date": "2026/11/23",
+    "desc": "統一超商-京泰",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 216.0,
+    "category": "交通",
+    "date": "2026/11/23",
+    "desc": "中油-豐億加油站",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 540.0,
+    "category": "交通",
+    "date": "2026/11/23",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 297.0,
+    "category": "事業",
+    "date": "2026/11/23",
+    "desc": "SKOOL.COM",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 4924.0,
+    "category": "旅行",
+    "date": "2026/11/24",
+    "desc": "ANT*TRIP.COM",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 3539.0,
+    "category": "旅行",
+    "date": "2026/11/24",
+    "desc": "ANT*TRIP.COM",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 675.0,
+    "category": "Apple",
+    "date": "2026/11/25",
+    "desc": "APPLE.COM/BILL",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 260.0,
+    "category": "餐飲",
+    "date": "2026/11/25",
+    "desc": "統一超商-市民",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 2640.0,
+    "category": "餐飲",
+    "date": "2026/11/25",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 1136.0,
+    "category": "其他",
+    "date": "2026/11/26",
+    "desc": "WHOP*TTRADES MENTORSHI",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 76.0,
+    "category": "購物",
+    "date": "2026/11/26",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 900.0,
+    "category": "餐飲",
+    "date": "2026/11/26",
+    "desc": "肝新",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 1854.0,
+    "category": "購物",
+    "date": "2026/11/26",
+    "desc": "SP UNDISPUTED",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 6798.0,
+    "category": "其他",
+    "date": "2026/11/27",
+    "desc": "JIANGTHEONE.COM",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 609.0,
+    "category": "交通",
+    "date": "2026/11/27",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 220.0,
+    "category": "交通",
+    "date": "2026/11/27",
+    "desc": "城市車旅大里新生西路",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 352.0,
+    "category": "餐飲",
+    "date": "2026/11/27",
+    "desc": "統一超商-興生",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 195.0,
+    "category": "餐飲",
+    "date": "2026/11/28",
+    "desc": "全家便利商店中和和連店",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 250.0,
+    "category": "生活",
+    "date": "2026/11/28",
+    "desc": "超越藥局",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 4444.0,
+    "category": "餐飲",
+    "date": "2026/11/28",
+    "desc": "秦味館",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 126.0,
+    "category": "餐飲",
+    "date": "2026/11/29",
+    "desc": "統一超商-興生",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 150.0,
+    "category": "購物",
+    "date": "2026/11/29",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 3000.0,
+    "category": "購物",
+    "date": "2026/11/29",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 1216.0,
+    "category": "AI/SaaS",
+    "date": "2026/11/29",
+    "desc": "SUPABASE",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 967.0,
+    "category": "餐飲",
+    "date": "2026/11/29",
+    "desc": "全家便利商店大里新榮店",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 60.0,
+    "category": "餐飲",
+    "date": "2026/11/29",
+    "desc": "全家便利商店大里新榮店",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 571.0,
+    "category": "交通",
+    "date": "2026/11/29",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 1540.0,
+    "category": "購物",
+    "date": "2026/12/01",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 167.0,
+    "category": "購物",
+    "date": "2026/12/01",
+    "desc": "秀泰全球影城股份有限公司台中",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 427.0,
+    "category": "餐飲",
+    "date": "2026/12/01",
+    "desc": "統一超商-新里",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 660.0,
+    "category": "交通",
+    "date": "2026/12/01",
+    "desc": "城市車旅大里新生西路",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 1406.0,
+    "category": "交通",
+    "date": "2026/12/01",
+    "desc": "中油-大里加油站",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 354.0,
+    "category": "交通",
+    "date": "2026/12/01",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 714.0,
+    "category": "餐飲",
+    "date": "2026/12/01",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 37.0,
+    "category": "餐飲",
+    "date": "2026/12/03",
+    "desc": "統一超商-新里",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 580.0,
+    "category": "交通",
+    "date": "2026/12/03",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 650.0,
+    "category": "其他",
+    "date": "2026/12/03",
+    "desc": "GOOGLE*GOOGLE*ONE 01M",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 238.0,
+    "category": "交通",
+    "date": "2026/12/03",
+    "desc": "中油-大里加油站",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 230.0,
+    "category": "餐飲",
+    "date": "2026/12/04",
+    "desc": "星巴克 大里門市",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 1003.0,
+    "category": "餐飲",
+    "date": "2026/12/04",
+    "desc": "星巴克 大里門市",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 465.0,
+    "category": "餐飲",
+    "date": "2026/12/04",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 633.0,
+    "category": "交通",
+    "date": "2026/12/04",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 899.0,
+    "category": "餐飲",
+    "date": "2026/12/04",
+    "desc": "統一超商-興生",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 1491.0,
+    "category": "事業",
+    "date": "2026/12/05",
+    "desc": "STREAMYARD.COM",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 5661.0,
+    "category": "購物",
+    "date": "2026/12/05",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 563.0,
+    "category": "交通",
+    "date": "2026/12/05",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 235.0,
+    "category": "餐飲",
+    "date": "2026/12/05",
+    "desc": "星巴克 大里門市",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 598.0,
+    "category": "交通",
+    "date": "2026/12/06",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 765.0,
+    "category": "餐飲",
+    "date": "2026/12/06",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 3481.0,
+    "category": "AI/SaaS",
+    "date": "2026/12/06",
+    "desc": "ANTHROPIC* CLAUDE SUB",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 1925.0,
+    "category": "餐飲",
+    "date": "2026/12/06",
+    "desc": "美滿日光",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 657.0,
+    "category": "餐飲",
+    "date": "2026/12/07",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 697.0,
+    "category": "AI/SaaS",
+    "date": "2026/12/07",
+    "desc": "ANTHROPIC",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 235.0,
+    "category": "餐飲",
+    "date": "2026/12/08",
+    "desc": "星巴克 大里門市",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 629.0,
+    "category": "餐飲",
+    "date": "2026/12/08",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
   }
 ]
