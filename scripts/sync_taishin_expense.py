@@ -144,7 +144,7 @@ EXPENSE_CATEGORIES = {
     ],
     '健身': [],
     '購物': ['SHOPEEPAY', 'READMOO', '讀墨', 
-        'PCHOME', '蝦皮', 'LALAPORT', '秀泰', 'GLOBAL MALL', '環球',
+        'PCHOME', '蝦皮', 'LALAPORT', 'GLOBAL MALL', '環球',
         '富邦MOMO', 'MOMO購物', '無印良品', 'MUJI', '金典', '勤美',
         'CONVERSE', '大魯閣', '台灣菸酒', '連加', 'HOLA',
         'TSUTAYA', 'BURTON', 'J STREAM', 'K區',
@@ -160,7 +160,7 @@ EXPENSE_CATEGORIES = {
         '歐萊德',
     ],
     '娛樂': [
-        '威秀影城', 'GOOGLE*YOUTUBE', 'GOOGLE *YOUTUBE', 'GOOGLE*TV', 'LINE STO',
+        '威秀影城', '秀泰', 'GOOGLE*YOUTUBE', 'GOOGLE *YOUTUBE', 'GOOGLE*TV', 'LINE STO',
         'DECATHLON', '迪卡儂', '大有運動',
         'YASMIN NIGHT', 'CLOUD NINE',
     ],

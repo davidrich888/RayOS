@@ -56,7 +56,14 @@ def load_cathay_module():
     return module
 
 
+# Manual labels confirmed by Ray for merchants the bank does not name: (date, amount) -> category
+MANUAL_OVERRIDES = {('2026/12/05', 5661.0): '約會'}  # ski gear bought for girlfriend
+
+
 def pick_category(row: dict, cathay) -> str:
+    manual = MANUAL_OVERRIDES.get((row.get('date'), float(row.get('amount', 0))))
+    if manual:
+        return manual
     current = row.get('category', '')
     if current in RAY_CATEGORIES:
         return current
