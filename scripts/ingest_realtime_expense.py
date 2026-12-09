@@ -65,11 +65,11 @@ def pick_category(row: dict, cathay) -> str:
     if manual:
         return manual
     current = row.get('category', '')
-    if current in RAY_CATEGORIES:
-        return current
     classified = cathay.classify(row['desc'])
     if classified != '其他':
         return classified
+    if current in RAY_CATEGORIES:
+        return current
     return (BANK_CATEGORY_MAP.get(current)
             or BANK_CATEGORY_MAP.get(row.get('bank_category', ''))
             or '其他')
