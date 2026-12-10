@@ -151,6 +151,7 @@ function onExpenseMonthChange(monthKey) {
 
 function updateExpenseSummary(data, prev) {
     document.getElementById('expense-total').textContent = 'NT$' + formatNumber(data.total);
+    updateDiningAlert(data);
     if (prev) {
         const diff = ((data.total - prev.total) / prev.total * 100).toFixed(0);
         const el = document.getElementById('expense-vs-prev');
@@ -167,6 +168,32 @@ function updateExpenseSummary(data, prev) {
     // Monthly average (all months)
     const avgTotal = expenseMonthly.length > 0 ? Math.round(expenseMonthly.reduce((s, m) => s + m.total, 0) / expenseMonthly.length) : 0;
     document.getElementById('expense-avg').textContent = 'NT$' + formatNumber(avgTotal);
+}
+
+// Dining monthly cap: warn at 15K, alert at 20K (Ray 2026-12-11)
+const DINING_WARN = 15000;
+const DINING_ALERT = 20000;
+
+function updateDiningAlert(data) {
+    const el = document.getElementById('expense-dining-alert');
+    if (!el) return;
+    const spent = Math.round((data.categories && data.categories['餐飲']) || 0);
+    const pct = Math.min(100, spent / DINING_ALERT * 100);
+    let color = '#4caf50';
+    let label = '正常';
+    if (spent >= DINING_ALERT) { color = '#f45b5b'; label = '🚨 已超過警告線，這個月不要再外食'; }
+    else if (spent >= DINING_WARN) { color = '#f7a35c'; label = `⚠️ 已過預警線，距警告線剩 NT$${formatNumber(DINING_ALERT - spent)}`; }
+    else { label = `距預警線剩 NT$${formatNumber(DINING_WARN - spent)}`; }
+    el.innerHTML = `<div style="border:1px solid ${color}55;border-left:3px solid ${color};border-radius:8px;padding:10px 16px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px;">
+            <span style="color:${color};font-weight:600;">🍽️ 餐飲 NT$${formatNumber(spent)} / ${formatNumber(DINING_ALERT)}</span>
+            <span style="color:rgba(255,255,255,0.55);">${label}</span>
+        </div>
+        <div style="position:relative;height:6px;background:#1f1f1f;border-radius:3px;">
+            <div style="width:${pct}%;height:100%;background:${color};border-radius:3px;"></div>
+            <div style="position:absolute;left:${DINING_WARN / DINING_ALERT * 100}%;top:-2px;width:1px;height:10px;background:#f7a35c;"></div>
+        </div>
+    </div>`;
 }
 
 function updateExpensePie(data) {
