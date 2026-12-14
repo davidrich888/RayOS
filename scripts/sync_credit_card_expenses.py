@@ -161,7 +161,7 @@ def email_year_from_date(date_str: str) -> int:
 # Daily summary: one full transaction block, pipe-delimited after strip_html_to_pipes()
 # Anchor: [正卡|附卡] | <last4> | YYYY/MM/DD | HH:MM | <region> | ... | NT$<amt> | <merchant> | <category> |
 DAILY_TXN_RE = re.compile(
-    r'(正卡|附卡)\s*\|\s*(\d{4})\s*\|\s*(\d{4}/\d{2}/\d{2})\s*\|\s*(\d{2}:\d{2})\s*\|\s*([A-Z]{2,4})\s*\|'
+    r'(正卡|附卡)\s*\|\s*(\d{4})?\s*\|\s*(\d{4}/\d{2}/\d{2})\s*\|\s*(\d{2}:\d{2})\s*\|\s*([A-Z]{2,4})\s*\|'
     r'.*?'
     r'NT\$\s*([\d,]+)\s*\|\s*([^|]*?)\s*\|\s*([^|]+?)\s*\|',
     re.DOTALL,
@@ -198,7 +198,7 @@ def parse_daily(text: str, msg_id: str) -> list[dict]:
             'date': date,
             'time': time,
             'card_type': card_type,
-            'card_last4': last4,
+            'card_last4': last4 or '',  # empty when the physical card was used
             'region': region,
             'desc': desc,
             'amount': amount,

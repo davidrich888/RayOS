@@ -21560,6 +21560,14 @@
     "month": "2026/11"
   },
   {
+    "amount": 888.0,
+    "category": "其他",
+    "date": "2026/11/15",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
     "amount": 6898.0,
     "category": "Prop Firm",
     "date": "2026/11/16",
@@ -21652,6 +21660,30 @@
     "category": "交易",
     "date": "2026/11/22",
     "desc": "TRADINGVIEWV*PRODUCT",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 147.0,
+    "category": "購物",
+    "date": "2026/11/22",
+    "desc": "樂購蝦皮股份有限公司",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 549.0,
+    "category": "購物",
+    "date": "2026/11/22",
+    "desc": "樂購蝦皮",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 2406.0,
+    "category": "購物",
+    "date": "2026/11/22",
+    "desc": "樂購蝦皮股份有限公司",
     "month": "2026/11",
     "card": "realtime-provisional"
   },
@@ -21760,6 +21792,14 @@
     "card": "realtime-provisional"
   },
   {
+    "amount": 1900.0,
+    "category": "購物",
+    "date": "2026/11/25",
+    "desc": "樂購蝦皮股份有限公司",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
     "amount": 260.0,
     "category": "餐飲",
     "date": "2026/11/25",
@@ -21771,6 +21811,14 @@
     "amount": 2640.0,
     "category": "餐飲",
     "date": "2026/11/25",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 543.0,
+    "category": "其他",
+    "date": "2026/11/26",
     "desc": "(未顯示商店)",
     "month": "2026/11",
     "card": "realtime-provisional"
@@ -21864,6 +21912,14 @@
     "card": "realtime-provisional"
   },
   {
+    "amount": 250.0,
+    "category": "交通",
+    "date": "2026/11/28",
+    "desc": "(未顯示商店)",
+    "month": "2026/11",
+    "card": "realtime-provisional"
+  },
+  {
     "amount": 126.0,
     "category": "餐飲",
     "date": "2026/11/29",
@@ -21932,6 +21988,14 @@
     "category": "娛樂",
     "date": "2026/12/01",
     "desc": "秀泰全球影城股份有限公司台中",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 2335.0,
+    "category": "購物",
+    "date": "2026/12/01",
+    "desc": "(未顯示商店)",
     "month": "2026/12",
     "card": "realtime-provisional"
   },
@@ -22112,6 +22176,14 @@
     "card": "realtime-provisional"
   },
   {
+    "amount": 1998.0,
+    "category": "生活",
+    "date": "2026/12/07",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
     "amount": 657.0,
     "category": "餐飲",
     "date": "2026/12/07",
@@ -22139,6 +22211,166 @@
     "amount": 629.0,
     "category": "餐飲",
     "date": "2026/12/08",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 95.0,
+    "category": "餐飲",
+    "date": "2026/12/09",
+    "desc": "全家便利商店大里永興店",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 295.0,
+    "category": "餐飲",
+    "date": "2026/12/09",
+    "desc": "星巴克 大里門市",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 704.0,
+    "category": "AI/SaaS",
+    "date": "2026/12/09",
+    "desc": "ANTHROPIC",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 425.0,
+    "category": "餐飲",
+    "date": "2026/12/09",
+    "desc": "統一超商-新榮",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 199.0,
+    "category": "餐飲",
+    "date": "2026/12/10",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 295.0,
+    "category": "餐飲",
+    "date": "2026/12/10",
+    "desc": "星巴克 大里門市",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 1200.0,
+    "category": "餐飲",
+    "date": "2026/12/10",
+    "desc": "星巴克 大里門市",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 629.0,
+    "category": "餐飲",
+    "date": "2026/12/10",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 704.0,
+    "category": "AI/SaaS",
+    "date": "2026/12/11",
+    "desc": "ANTHROPIC",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 432.0,
+    "category": "交通",
+    "date": "2026/12/11",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 508.0,
+    "category": "交通",
+    "date": "2026/12/11",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 352.0,
+    "category": "餐飲",
+    "date": "2026/12/11",
+    "desc": "統一超商-興福",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 500.0,
+    "category": "交通",
+    "date": "2026/12/11",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 1208.0,
+    "category": "餐飲",
+    "date": "2026/12/11",
+    "desc": "全聯福利中心-大里新芳",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 583.0,
+    "category": "交通",
+    "date": "2026/12/12",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 586.0,
+    "category": "交通",
+    "date": "2026/12/12",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 251.0,
+    "category": "交通",
+    "date": "2026/12/12",
+    "desc": "中油-大里加油站",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 130.0,
+    "category": "餐飲",
+    "date": "2026/12/13",
+    "desc": "(未顯示商店)",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 293.0,
+    "category": "餐飲",
+    "date": "2026/12/13",
+    "desc": "統一超商-萬文",
+    "month": "2026/12",
+    "card": "realtime-provisional"
+  },
+  {
+    "amount": 3916.0,
+    "category": "餐飲",
+    "date": "2026/12/13",
     "desc": "(未顯示商店)",
     "month": "2026/12",
     "card": "realtime-provisional"
