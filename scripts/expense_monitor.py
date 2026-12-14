@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Daily spending monitor: email Ray when the Cathay cycle total crosses a level.
+"""Daily spending monitor: email Ray the Cathay cycle total once a day.
+
+Plain Python on launchd: no LLM is called, so it costs no tokens.
 
 Read-only on the expense data: it merges today's Gmail notices with the realtime
 JSON in memory. Taishin has no per-transaction email, so it is NOT counted.
 
-Each level is mailed once per cycle (state in STATE_FILE).
+One mail per day (state in STATE_FILE); the subject flags a newly crossed level.
 Default sends; use --dry-run to print the mail instead.
 """
 import argparse
@@ -28,6 +30,7 @@ LIMIT = 50_000
 LEVELS = (35_000, 45_000, 50_000)   # NT$, cumulative within one cycle
 CATHAY_CLOSING_DAY = 18
 EXCLUDED = {'旅行', 'Prop Firm'}
+DETAIL_ROWS = 15
 MAIL_TO = 'me'
 STATE_FILE = Path.home() / '.rayos-expense-alert.json'
 
@@ -136,10 +139,10 @@ def build_html(picked: list[tuple[dict, str]], start: dt.date, end: dt.date,
                    f'{bar(value / peak, "#2c6e9b", 10) if value else ""}</td>'
                    f'<td width="18%" align="right">{value:,.0f}</td></tr>')
         day += dt.timedelta(days=1)
-    out.append('</table><h3 style="margin:24px 0 8px">明細（最新在上）</h3>'
+    out.append(f'</table><h3 style="margin:24px 0 8px">最近 {DETAIL_ROWS} 筆</h3>'
                '<table width="100%" cellpadding="4" cellspacing="0" style="font-size:12px">')
     newest = sorted(picked, key=lambda x: (x[0]['date'], x[0].get('time', '')), reverse=True)
-    for i, (row, category) in enumerate(newest):
+    for i, (row, category) in enumerate(newest[:DETAIL_ROWS]):
         out.append(f'<tr style="background:{"#f6f6f6" if i % 2 else "#fff"}">'
                    f'<td width="12%">{row["date"][5:]}</td><td>{html.escape(row["desc"])}</td>'
                    f'<td width="18%">{html.escape(category)}</td>'
@@ -174,10 +177,14 @@ def main() -> int:
     crossed = max((lv for lv in LEVELS if total >= lv), default=0)
     state = json.loads(STATE_FILE.read_text()) if STATE_FILE.exists() else {}
     sent = state.get(str(end), 0)
+    today = str(dt.date.today())
     print(f'{dt.datetime.now():%F %T} cycle={start}..{end} total={total:,.0f} '
-          f'crossed={crossed} already_sent={sent}')
+          f'crossed={crossed} already_flagged={sent}')
 
-    subject = f'[支出警示] 國泰本期 NT${total:,.0f}（已過 {crossed:,} 門檻）'
+    left = LIMIT - total
+    subject = f'[支出提醒] 國泰本期 NT${total:,.0f}，{"剩" if left >= 0 else "超支"} NT${abs(left):,.0f}'
+    if crossed > sent:
+        subject = f'⚠️ 剛過 {crossed:,} 門檻｜{subject}'
     if args.dry_run:
         print(subject)
         print(body)
@@ -185,14 +192,17 @@ def main() -> int:
             Path(args.html_out).write_text(body_html, encoding='utf-8')
         return 0
     if args.sample:
-        send_mail(f'[支出警示・圖表樣本] 國泰本期 NT${total:,.0f}', body, body_html)
+        send_mail(f'[樣本] {subject}', body, body_html)
         print('  sample sent')
         return 0
-    if crossed > sent:
-        send_mail(subject, body, body_html)
-        state[str(end)] = crossed
-        STATE_FILE.write_text(json.dumps(state))
-        print('  mail sent')
+    if state.get('last_sent') == today:
+        print('  already sent today')
+        return 0
+    send_mail(subject, body, body_html)
+    state[str(end)] = max(sent, crossed)
+    state['last_sent'] = today
+    STATE_FILE.write_text(json.dumps(state))
+    print('  mail sent')
     return 0
 
 
