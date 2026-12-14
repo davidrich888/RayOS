@@ -21413,6 +21413,14 @@
     "month": "2026/11"
   },
   {
+    "date": "2026/11/06",
+    "desc": "全家便利商店-台中上和苑A9519 TAICHU",
+    "amount": 117.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
     "date": "2026/11/07",
     "desc": "國外交易手續費 -TRADER",
     "amount": 30.0,
@@ -21425,6 +21433,46 @@
     "amount": 2002.0,
     "category": "交易",
     "month": "2026/11"
+  },
+  {
+    "date": "2026/11/07",
+    "desc": "網路銀行繳款",
+    "amount": -17966.0,
+    "category": "其他",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/07",
+    "desc": "聯信-50嵐-大里中興店A9519 TAICHU",
+    "amount": 120.0,
+    "category": "其他",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/07",
+    "desc": "全家便利商店-大里新大益A9519 TAICHU",
+    "amount": 611.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/07",
+    "desc": "必勝客-台中大里店DLA9519 TAICHU",
+    "amount": 1129.0,
+    "category": "其他",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/07",
+    "desc": "優步福爾摩沙股份有限公司-中天TAIPEI",
+    "amount": 634.0,
+    "category": "交通",
+    "month": "2026/11",
+    "card": "taishin"
   },
   {
     "date": "2026/11/08",
@@ -21448,6 +21496,38 @@
     "month": "2026/11"
   },
   {
+    "date": "2026/11/08",
+    "desc": "聯信-台灣麥當勞SOK-A9519 TAICHU",
+    "amount": 69.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/08",
+    "desc": "厝秘-大里店A9519 TAICHU",
+    "amount": 2100.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/08",
+    "desc": "全家便利商店-大里大功店A9519 TAICHU",
+    "amount": 230.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/08",
+    "desc": "全家便利商店-大里新榮店A9519 TAICHU",
+    "amount": 121.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
     "date": "2026/11/09",
     "desc": "國外交易手續費 -APPLE.",
     "amount": 7.0,
@@ -21460,6 +21540,22 @@
     "amount": 490.0,
     "category": "Apple",
     "month": "2026/11"
+  },
+  {
+    "date": "2026/11/09",
+    "desc": "優步福爾摩沙股份有限公司-中華TAIPEI",
+    "amount": 569.0,
+    "category": "交通",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/09",
+    "desc": "優步-UBER EATS 優市TAIPEI",
+    "amount": 316.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
   },
   {
     "date": "2026/11/10",
@@ -21518,6 +21614,14 @@
     "month": "2026/11"
   },
   {
+    "date": "2026/11/11",
+    "desc": "優步-麥當勞 S581大里中興TAIPEI",
+    "amount": 396.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
     "date": "2026/11/12",
     "desc": "國外交易手續費 -ANTHRO",
     "amount": 10.0,
@@ -21560,12 +21664,84 @@
     "month": "2026/11"
   },
   {
+    "date": "2026/11/14",
+    "desc": "優步福爾摩沙股份有限公司-中天TAIPEI",
+    "amount": 168.0,
+    "category": "交通",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/14",
+    "desc": "優步-香福記脆皮烤鴨 東區園道TAIPEI",
+    "amount": 562.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/14",
+    "desc": "優步-UBER EATS 優市TAIPEI",
+    "amount": 779.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/14",
+    "desc": "優步-肯德基KFC炸雞廚房 大TAIPEI",
+    "amount": 787.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/14",
+    "desc": "優步福爾摩沙股份有限公司-飛狗TAIPEI",
+    "amount": 107.0,
+    "category": "交通",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
     "amount": 888.0,
     "category": "其他",
     "date": "2026/11/15",
     "desc": "(未顯示商店)",
     "month": "2026/11",
     "card": "realtime-provisional"
+  },
+  {
+    "date": "2026/11/15",
+    "desc": "優步-一沐日 大里大明店TAIPEI",
+    "amount": 226.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/15",
+    "desc": "統一超商-萬文A9519 TAICHU",
+    "amount": 139.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/15",
+    "desc": "中油-大里加油站A9519 TAICHU",
+    "amount": 241.0,
+    "category": "交通",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/15",
+    "desc": "聯信-台灣麥當勞SOK-A9519 TAICHU",
+    "amount": 69.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
   },
   {
     "amount": 6898.0,
@@ -21584,6 +21760,14 @@
     "card": "realtime-provisional"
   },
   {
+    "date": "2026/11/16",
+    "desc": "優步-中天衛星車隊A9519 TAIPEI",
+    "amount": 619.0,
+    "category": "交通",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
     "amount": 672.0,
     "category": "餐飲",
     "date": "2026/11/17",
@@ -21592,12 +21776,52 @@
     "card": "realtime-provisional"
   },
   {
+    "date": "2026/11/17",
+    "desc": "統一超商-新里A9519 TAICHU",
+    "amount": 37.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/17",
+    "desc": "優步-中華大車隊股份有限A9519 TAIPEI",
+    "amount": 355.0,
+    "category": "交通",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/18",
+    "desc": "優步-麥當勞 S581大A9519 TAIPEI",
+    "amount": 356.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
     "amount": 200.0,
     "category": "餐飲",
     "date": "2026/11/19",
     "desc": "星巴克 大里門市",
     "month": "2026/11",
     "card": "realtime-provisional"
+  },
+  {
+    "date": "2026/11/19",
+    "desc": "星巴克 大里門市A9519 TAICHU",
+    "amount": 160.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
+    "date": "2026/11/19",
+    "desc": "連加*LINEPAY*NONETAIPEI",
+    "amount": 1272.0,
+    "category": "購物",
+    "month": "2026/11",
+    "card": "taishin"
   },
   {
     "amount": 714.0,
@@ -21646,6 +21870,14 @@
     "desc": "統一超商-新里",
     "month": "2026/11",
     "card": "realtime-provisional"
+  },
+  {
+    "date": "2026/11/21",
+    "desc": "連加*連加*天仁茗茶TAIPEI",
+    "amount": 150.0,
+    "category": "購物",
+    "month": "2026/11",
+    "card": "taishin"
   },
   {
     "amount": 2023.0,
@@ -21736,6 +21968,14 @@
     "card": "realtime-provisional"
   },
   {
+    "date": "2026/11/22",
+    "desc": "連加*LINEPAY*NEW MOTION LTDTAIPEI",
+    "amount": 40.0,
+    "category": "購物",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
     "amount": 198.0,
     "category": "餐飲",
     "date": "2026/11/23",
@@ -21768,6 +22008,14 @@
     "card": "realtime-provisional"
   },
   {
+    "date": "2026/11/23",
+    "desc": "連加*LINEPAY*MENYA ROKKATAIPEI",
+    "amount": 580.0,
+    "category": "購物",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
     "amount": 4924.0,
     "category": "旅行",
     "date": "2026/11/24",
@@ -21782,6 +22030,14 @@
     "desc": "ANT*TRIP.COM",
     "month": "2026/11",
     "card": "realtime-provisional"
+  },
+  {
+    "date": "2026/11/24",
+    "desc": "繳交115年11月份電話費  09637***56",
+    "amount": 599.0,
+    "category": "生活",
+    "month": "2026/11",
+    "card": "taishin"
   },
   {
     "amount": 675.0,
@@ -21856,6 +22112,14 @@
     "card": "realtime-provisional"
   },
   {
+    "date": "2026/11/26",
+    "desc": "連加*LINEPAY*SUGAR CUISINETAIPEI",
+    "amount": 469.0,
+    "category": "購物",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
     "amount": 6798.0,
     "category": "投資自己",
     "date": "2026/11/27",
@@ -21886,6 +22150,14 @@
     "desc": "統一超商-興生",
     "month": "2026/11",
     "card": "realtime-provisional"
+  },
+  {
+    "date": "2026/11/27",
+    "desc": "全家便利商店-大里新榮店A9519 TAICHU",
+    "amount": 817.0,
+    "category": "餐飲",
+    "month": "2026/11",
+    "card": "taishin"
   },
   {
     "amount": 195.0,
@@ -21976,6 +22248,14 @@
     "card": "realtime-provisional"
   },
   {
+    "date": "2026/11/29",
+    "desc": "連加*LINEPAY*AICHAO BUILDINTAIPEI",
+    "amount": 250.0,
+    "category": "購物",
+    "month": "2026/11",
+    "card": "taishin"
+  },
+  {
     "amount": 1540.0,
     "category": "購物",
     "date": "2026/12/01",
@@ -22038,6 +22318,14 @@
     "desc": "(未顯示商店)",
     "month": "2026/12",
     "card": "realtime-provisional"
+  },
+  {
+    "date": "2026/12/01",
+    "desc": "連加*LINEPAY*SHOWTIME GLOBATAIPEI",
+    "amount": 1080.0,
+    "category": "購物",
+    "month": "2026/12",
+    "card": "taishin"
   },
   {
     "amount": 37.0,

@@ -86,7 +86,8 @@ def main() -> int:
 
     statement_rows = [t for t in existing if t.get('card') != PROVISIONAL]
     old_provisional = len(existing) - len(statement_rows)
-    cutoff = max(t['date'] for t in statement_rows)
+    # Cathay statement cut-off only: a Taishin statement says nothing about Cathay rows.
+    cutoff = max(t['date'] for t in statement_rows if t.get('card') != 'taishin')
     print(f'statement rows={len(statement_rows)}  old provisional rows={old_provisional}  cutoff={cutoff}')
 
     seen_keys = {(t['date'], t['desc'], round(t['amount'], 2)) for t in statement_rows}

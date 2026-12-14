@@ -569,7 +569,7 @@ def merge_transactions(existing: list[dict], new_txns: list[dict]) -> list[dict]
     for t in new_txns:
         key = f"{t['date']}|{t['desc']}|{t['amount']}"
         if key not in existing_keys:
-            existing.append(t)
+            existing.append({**t, 'card': 'taishin'})  # ingest_realtime_expense relies on this
             existing_keys.add(key)
             added += 1
 
