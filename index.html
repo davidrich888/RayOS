@@ -20,6 +20,18 @@
     <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
+    <!-- Automation health: stays hidden unless a job failed or the daily check stopped -->
+    <div id="health-banner" hidden style="position:fixed;right:16px;bottom:16px;z-index:9999;max-width:340px;max-height:50vh;overflow:auto;padding:12px 16px;border:1px solid #d4c5a9;border-radius:10px;background:#1a1a1a;color:#eee;font-size:13px;line-height:1.7;white-space:pre-line;cursor:pointer" onclick="this.hidden=true"></div>
+    <script>
+    fetch('/data/health.json', { cache: 'no-store' }).then((r) => r.json()).then((h) => {
+        const lines = h.problems.map((p) => '• ' + p.name + '：' + p.reason);
+        if (Date.now() - new Date(h.checked_at) > 36 * 3600 * 1000) lines.unshift('• 健檢沒跑，最後一次 ' + h.checked_at);
+        if (!lines.length) return;
+        const box = document.getElementById('health-banner');
+        box.textContent = '⚠️ 自動化需要處理（點一下收起）\n' + lines.join('\n');
+        box.hidden = false;
+    }).catch(() => {});
+    </script>
     <button class="mobile-menu-btn" onclick="toggleMobileMenu()">&#9776;</button>
     <div class="sidebar-overlay" onclick="toggleMobileMenu()"></div>
     
