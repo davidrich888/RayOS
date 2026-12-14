@@ -1,6 +1,18 @@
 {
- "checked_at": "2026-12-15T03:33",
+ "checked_at": "2026-12-15T03:34",
  "problems": [
+  {
+   "name": "交易主機 IP 備份",
+   "reason": "最近一次執行失敗"
+  },
+  {
+   "name": "交易資料同步",
+   "reason": "最近一次執行失敗"
+  },
+  {
+   "name": "TradeZella 同步（要重新登入）",
+   "reason": "最近一次執行失敗"
+  },
   {
    "name": "streamyard-regrab-tracks",
    "reason": "exit 2"
