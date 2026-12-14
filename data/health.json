@@ -1,14 +1,6 @@
 {
- "checked_at": "2026-12-15T03:20",
+ "checked_at": "2026-12-15T03:33",
  "problems": [
-  {
-   "name": "Skool 會員資料",
-   "reason": "資料停在 2026-09-08"
-  },
-  {
-   "name": "Skool 課程進度",
-   "reason": "資料停在 2026-09-08"
-  },
   {
    "name": "streamyard-regrab-tracks",
    "reason": "exit 2"
