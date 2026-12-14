@@ -795,7 +795,10 @@ def sync_transactions_to_notion(transactions: list[dict], headers: dict) -> int:
     Schema: 描述(title), 分類(select), 日期(date), 月份(rich_text), 金額(number)
     Deduplicates by checking existing entries for the same months.
     """
-    positive = [t for t in transactions if t['amount'] > 0]
+    # Provisional Cathay rows are excluded: the Cathay statement writes them later
+    # under different descriptions, which would double them in Notion.
+    positive = [t for t in transactions
+                if t['amount'] > 0 and t.get('card') != 'realtime-provisional']
     months = set(t['month'] for t in positive)
 
     # Query existing entries for dedup
