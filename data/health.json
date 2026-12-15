@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-15T08:50",
+ "checked_at": "2026-12-15T10:15",
  "problems": [
   {
    "name": "skool-members",
@@ -16,10 +16,6 @@
   {
    "name": "skool-hackers-ray-footprint",
    "reason": "exit 1"
-  },
-  {
-   "name": "交易主機 IP 備份",
-   "reason": "最近一次執行失敗"
   },
   {
    "name": "交易資料同步",
