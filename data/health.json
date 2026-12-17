@@ -1,14 +1,6 @@
 {
- "checked_at": "2026-12-15T10:15",
+ "checked_at": "2026-12-17T08:59",
  "problems": [
-  {
-   "name": "skool-members",
-   "reason": "exit 1"
-  },
-  {
-   "name": "skool-posts",
-   "reason": "exit 1"
-  },
   {
    "name": "skool-post-comments",
    "reason": "exit 1"
@@ -28,10 +20,6 @@
   {
    "name": "trading-data-sync",
    "reason": "exit 1"
-  },
-  {
-   "name": "streamyard-regrab-tracks",
-   "reason": "exit 2"
   },
   {
    "name": "personal-sync",
