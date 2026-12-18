@@ -1,12 +1,8 @@
 {
- "checked_at": "2026-12-17T08:59",
+ "checked_at": "2026-12-18T09:10",
  "problems": [
   {
-   "name": "skool-post-comments",
-   "reason": "exit 1"
-  },
-  {
-   "name": "skool-hackers-ray-footprint",
+   "name": "ig-metrics-collector",
    "reason": "exit 1"
   },
   {
