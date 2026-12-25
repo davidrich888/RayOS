@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-23T09:13",
+ "checked_at": "2026-12-25T09:09",
  "problems": [
   {
    "name": "ig-metrics-collector",
@@ -14,10 +14,6 @@
    "reason": "最近一次執行失敗"
   },
   {
-   "name": "tft-wall-sync",
-   "reason": "exit 1"
-  },
-  {
    "name": "trading-data-sync",
    "reason": "exit 1"
   },
@@ -27,6 +23,10 @@
   },
   {
    "name": "tradezella-daily-sync",
+   "reason": "exit 1"
+  },
+  {
+   "name": "kanghe-price",
    "reason": "exit 1"
   },
   {
