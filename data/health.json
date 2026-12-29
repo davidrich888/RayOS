@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28T09:01",
+ "checked_at": "2026-12-29T09:19",
  "problems": [
   {
    "name": "ig-metrics-collector",
@@ -19,6 +19,10 @@
   },
   {
    "name": "trading-data-sync",
+   "reason": "exit 1"
+  },
+  {
+   "name": "tft-live-calendar",
    "reason": "exit 1"
   },
   {
