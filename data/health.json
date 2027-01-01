@@ -1,10 +1,6 @@
 {
- "checked_at": "2026-12-31T08:59",
+ "checked_at": "2027-01-01T09:02",
  "problems": [
-  {
-   "name": "ig-metrics-collector",
-   "reason": "exit 1"
-  },
   {
    "name": "交易資料同步",
    "reason": "最近一次執行失敗"
@@ -27,6 +23,10 @@
   },
   {
    "name": "tradezella-daily-sync",
+   "reason": "exit 1"
+  },
+  {
+   "name": "kanghe-price",
    "reason": "exit 1"
   },
   {
